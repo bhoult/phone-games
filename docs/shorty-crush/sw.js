@@ -1,8 +1,8 @@
-// Offline cache for Shorty Crush. The whole game is nine static files, so
+// Offline cache for Shorty Crush. The whole game is ten static files, so
 // they are all fetched at install time; after that no network is needed.
-// 045cd6c6e38b is replaced by build.sh so each build gets a fresh cache.
+// 0e66468d956e is replaced by build.sh so each build gets a fresh cache.
 const PREFIX = "shorty-crush-";
-const CACHE = PREFIX + "045cd6c6e38b";
+const CACHE = PREFIX + "0e66468d956e";
 const FILES = [
   "./",
   "index.html",
@@ -10,6 +10,7 @@ const FILES = [
   "engine.js",
   "shorty-crush.wasm",
   "manifest.webmanifest",
+  "cover.jpg",
   "icons/icon-180.png",
   "icons/icon-192.png",
   "icons/icon-512.png",

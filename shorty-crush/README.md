@@ -21,6 +21,10 @@ Shorty was a real chicken. Her real name was Shirley Ann, and she was called
 Shorty because of her short comb. The game is the same game as
 [Rufus Crush](../rufus-crush/), rebuilt around her.
 
+Her story is in [*The Equation for Hope*](https://www.amazon.com/dp/B0HCX3C3MT)
+by Megan Heikkila. The game opens on the book: its cover, a link to it, and a
+PLAY button once the game has loaded.
+
 Written in Rust, drawn with WebGL, compiled to one WebAssembly file. Everything
 (art, font, sound) is inside the build: it makes no network requests and runs
 offline.
@@ -152,7 +156,8 @@ game/     everything you see and hear (macroquad -> WebGL).
   src/gfx.rs      sprite drawing, plus the two shaders (added light, and the gleam)
   assets/svg/     all the art, as SVG
   build.rs        rasterises the SVGs into a texture atlas at build time
-web/      index.html, the JS bridge, service worker, manifest
+web/      index.html (with the startup screen), the JS bridge, service worker,
+          manifest, and the cover of the book
 android/  the WebView shell
 tools/    test driver, contact sheets, balance tuning
 ```
@@ -213,7 +218,9 @@ out.png` renders a contact sheet of the atlas to look at. Shorty's parts share
 one coordinate space (300 x 330), and each part's `viewBox` says where it sits.
 Her feathers are `#ffffff`, shaded with `#e3e7f3` and `#cfd5e6`, and outlined in
 `#3b3a52`, in every drawing she appears in: to change her colour, replace those
-four across `game/assets/svg/`.
+four across `game/assets/svg/`. The one drawing that is not edited by hand is
+the book on page 20 (`story/book.svg`): `tools/book_svg.py` writes it,
+lettering and all, because the build's SVG renderer has no text support.
 
 **Jokes** are in `game/src/content.rs`.
 
@@ -244,7 +251,9 @@ node tools/drive.mjs "http://localhost:8080/?level=1&debug=1" shots \
 ```
 
 The page takes a few switches in its address for this. A session that fakes
-progress or settings (`unlock`, `mute`, `difficulty`) never writes to saved data:
+progress or settings (`unlock`, `mute`, `difficulty`) never writes to saved data.
+An address with `level`, `screen`, `debug` or `auto` in it skips the startup
+screen, so nothing has to press PLAY:
 
 | switch | effect |
 | --- | --- |
@@ -258,6 +267,7 @@ progress or settings (`unlock`, `mute`, `difficulty`) never writes to saved data
 | `unlock=1` | all levels open |
 | `debug=1` | narrate state changes to the console |
 | `mute=1` | start silent |
+| `intro=0` | skip the startup screen (`intro=1` shows it even with other switches) |
 | `difficulty=0` | Easy (`1` Normal, `2` Hard), for this session only |
 
 `tools/dump_audio.sh` renders every sound to a WAV file.
@@ -272,10 +282,14 @@ one; the second one runs it. Progress is kept. The Android app: run
 
 ## Credits
 
-- Shorty's story: *The Equation for Hope: A Practical Guide for Finding Hope in
-  the Lord in Every Situation* by Megan Heikkila: chapter 1, and two later
-  mentions. The story is retold in the game's own words; one sentence is quoted from the book: "If a
-  chicken can get her hopes up, so can you."
+- Shorty's story: [*The Equation for Hope: A Biblical Guide for Finding Hope in
+  Every Situation*](https://www.amazon.com/dp/B0HCX3C3MT) by Megan Heikkila:
+  chapter 1, and two later mentions. The story is retold in the game's own
+  words; one sentence is quoted from the book: "If a chicken can get her hopes
+  up, so can you."
+- The book's cover (`web/cover.jpg`) is shown on the startup screen, and the
+  book on page 20 of the scrapbook is drawn after it. The cover belongs to the
+  book, not to this game.
 - Font: [Lilita One](https://fonts.google.com/specimen/Lilita+One) by Juan
   Montoreano, SIL Open Font License (`game/assets/font/OFL.txt`).
 - Engine: [macroquad](https://macroquad.rs) (MIT / Apache-2.0).

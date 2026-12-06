@@ -17,7 +17,7 @@ cargo build -p shorty-crush --release --target "$TARGET"
 
 rm -rf dist
 mkdir -p dist/icons
-cp web/index.html web/shorty.js web/manifest.webmanifest dist/
+cp web/index.html web/shorty.js web/manifest.webmanifest web/cover.jpg dist/
 cp web/icons/*.png dist/icons/
 cp "target/$TARGET/release/shorty-crush.wasm" dist/
 
@@ -44,7 +44,7 @@ fi
 
 # Stamp the service worker with a hash of everything it caches, so phones
 # pick up a new build instead of sitting on the old cache.
-BUILD_ID=$(cat dist/index.html dist/shorty.js dist/engine.js dist/shorty-crush.wasm dist/manifest.webmanifest dist/icons/*.png | sha256sum | cut -c1-12)
+BUILD_ID=$(cat dist/index.html dist/shorty.js dist/engine.js dist/shorty-crush.wasm dist/manifest.webmanifest dist/cover.jpg dist/icons/*.png | sha256sum | cut -c1-12)
 sed "s/__BUILD_ID__/$BUILD_ID/" web/sw.js > dist/sw.js
 
 echo "built dist/ ($(du -sh dist | cut -f1), build $BUILD_ID)"

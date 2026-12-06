@@ -19,7 +19,7 @@ echo "sdk.dir=$ANDROID_HOME" > local.properties
 ASSETS=app/src/main/assets/game
 rm -rf "$ASSETS"
 mkdir -p "$ASSETS/icons" app/src/main/res/drawable-nodpi
-cp ../dist/index.html ../dist/shorty.js ../dist/engine.js ../dist/shorty-crush.wasm ../dist/manifest.webmanifest "$ASSETS/"
+cp ../dist/index.html ../dist/shorty.js ../dist/engine.js ../dist/shorty-crush.wasm ../dist/manifest.webmanifest ../dist/cover.jpg "$ASSETS/"
 cp ../dist/icons/*.png "$ASSETS/icons/"
 cp ../dist/icons/icon-512.png app/src/main/res/drawable-nodpi/icon_art.png
 

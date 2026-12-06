@@ -244,8 +244,8 @@ static PAGES: [Page; 21] = [
     Page {
         title: "The Hope Chicken",
         text: "Megan learned to hope, and wrote a book about how: The Equation for Hope, by Megan Heikkila. Shorty is in it. It calls her the famous hope chicken, and there is a hen on the cover.",
-        light: 0xffecc4, mood: Mood::Proud, at: 0.34,
-        props: &[front(spr::BOOK, 0.76, 0.975, 0.25)],
+        light: 0xffecc4, mood: Mood::Proud, at: 0.32,
+        props: &[front(spr::BOOK, 0.765, 0.985, 0.36)],
         ..PLAIN
     },
     Page {
@@ -490,8 +490,10 @@ impl Story {
         let prop = |p: &Prop| {
             let w = p.w * pic.w;
             let h = w * p.s.h / p.s.w;
-            // hens are white whatever the light: Shorty is drawn untinted, so her sisters are too
-            let tint = if p.s.x == spr::HEN.x && p.s.y == spr::HEN.y { WHITE } else { light };
+            // hens are white whatever the light: Shorty is drawn untinted, so her sisters are too.
+            // The book keeps its printed colours for the same reason: it is a real cover.
+            let same = |a: Spr| p.s.x == a.x && p.s.y == a.y;
+            let tint = if same(spr::HEN) || same(spr::BOOK) { WHITE } else { light };
             g.spr(p.s, pic.x + p.x * pic.w, pic.y + p.y * pic.h - h / 2.0, w, h, 0.0, tint);
         };
         for p in page.props.iter().filter(|p| !p.front) {

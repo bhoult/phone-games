@@ -1,6 +1,8 @@
 package co.hoult.shortycrush;
 
 import android.app.Activity;
+import android.content.ActivityNotFoundException;
+import android.content.Intent;
 import android.graphics.Rect;
 import android.net.Uri;
 import android.os.Build;
@@ -29,7 +31,8 @@ import java.util.Map;
  * treats it as a normal secure site (which WebAssembly streaming and
  * localStorage want). Every request to that address is answered from
  * assets/game; requests to anywhere else are refused. Nothing is fetched from
- * the network, and the app does not hold the INTERNET permission.
+ * the network, and the app does not hold the INTERNET permission. The one
+ * link out, to the book on the startup screen, opens in the phone's browser.
  */
 public class MainActivity extends Activity {
     private static final String HOST = "shorty-crush.invalid";
@@ -70,7 +73,14 @@ public class MainActivity extends Activity {
             @Override
             public boolean shouldOverrideUrlLoading(WebView view, WebResourceRequest request) {
                 // never navigate away from the game
-                return !HOST.equals(request.getUrl().getHost());
+                if (HOST.equals(request.getUrl().getHost())) {
+                    return false;
+                }
+                // a link out (the book on the startup screen) is handed to the phone's browser
+                if (request.hasGesture() && "https".equals(request.getUrl().getScheme())) {
+                    openOutside(request.getUrl());
+                }
+                return true;
             }
         });
 
@@ -84,6 +94,15 @@ public class MainActivity extends Activity {
         }
 
         web.loadUrl(HOME);
+    }
+
+    /** Opens a web address in whatever the phone uses for links; the game itself stays put. */
+    private void openOutside(Uri url) {
+        try {
+            startActivity(new Intent(Intent.ACTION_VIEW, url).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK));
+        } catch (ActivityNotFoundException | SecurityException nothingToOpenItWith) {
+            Toast.makeText(this, "No browser to open that with", Toast.LENGTH_SHORT).show();
+        }
     }
 
     /** Answers a request from the files packed into the APK. */
@@ -118,6 +137,7 @@ public class MainActivity extends Activity {
         if (path.endsWith(".js")) return "text/javascript";
         if (path.endsWith(".wasm")) return "application/wasm";
         if (path.endsWith(".png")) return "image/png";
+        if (path.endsWith(".jpg")) return "image/jpeg";
         if (path.endsWith(".webmanifest")) return "application/manifest+json";
         return "application/octet-stream";
     }

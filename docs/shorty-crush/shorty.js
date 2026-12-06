@@ -1,5 +1,5 @@
 // The few browser things the Rust side can't reach through macroquad:
-// saved progress, haptics, safe-area insets, the loading splash and the
+// saved progress, haptics, safe-area insets, the startup screen and the
 // offline service worker. Registered as a miniquad plugin.
 (function () {
   "use strict";
@@ -22,6 +22,27 @@
     var cs = getComputedStyle(el);
     var v = [cs.paddingTop, cs.paddingRight, cs.paddingBottom, cs.paddingLeft][i];
     return parseFloat(v) || 0;
+  }
+
+  // The startup screen (the book Shorty's story comes from) stays up until
+  // PLAY is pressed. Addresses that carry a test switch go straight in, so
+  // the driver and links to a level need no tap: intro=1 shows it anyway,
+  // intro=0 never does.
+  var query = new URLSearchParams(location.search);
+  var straightIn = query.has("intro")
+    ? query.get("intro") === "0"
+    : ["level", "screen", "debug", "auto"].some(function (k) { return query.has(k); });
+  var held = !straightIn; // no sound from the game while the startup screen is up
+
+  function leave() {
+    var s = document.getElementById("splash");
+    held = false;
+    if (!s || s.classList.contains("gone")) return;
+    s.classList.add("gone");
+    setTimeout(function () { s.remove(); }, 500);
+    audio(true);
+    var canvas = document.getElementById("glcanvas");
+    if (canvas) canvas.focus();
   }
 
   miniquad_add_plugin({
@@ -50,10 +71,21 @@
       env.shorty_inset = function (i) { return inset(i); };
       env.shorty_now = function () { return Date.now(); };
       env.shorty_ready = function () {
-        var s = document.getElementById("splash");
-        if (s) {
-          s.classList.add("gone");
-          setTimeout(function () { s.remove(); }, 500);
+        if (straightIn) {
+          leave();
+          return;
+        }
+        // Loaded: the loading line makes way for PLAY, and the game waits
+        // quietly behind the startup screen until it is pressed.
+        audio(false);
+        var wait = document.getElementById("splash-wait");
+        var play = document.getElementById("splash-play");
+        if (wait) wait.hidden = true;
+        if (play) {
+          play.hidden = false;
+          play.addEventListener("click", leave);
+        } else {
+          leave();
         }
       };
     },
@@ -63,17 +95,37 @@
   // Browsers also refuse to start audio until a tap, and some suspend it
   // again later, so every touch gives suspended audio another nudge.
   function audio(run) {
+    if (held) run = false;
     (window.shortyAudio || []).forEach(function (ctx) {
       try {
         if (run && ctx.state === "suspended") ctx.resume();
-        if (!run && ctx.state === "running") ctx.suspend();
+        // while held, suspend whatever the state: a context that is still
+        // starting up would otherwise begin playing a moment later
+        if (!run && (held || ctx.state === "running")) ctx.suspend();
       } catch (e) {}
     });
   }
   document.addEventListener("visibilitychange", function () { audio(!document.hidden); });
   ["pointerdown", "touchend", "keydown"].forEach(function (type) {
-    document.addEventListener(type, function () { if (!document.hidden) audio(true); }, { passive: true });
+    document.addEventListener(type, function () {
+      if (held) {
+        // the engine starts its audio on the first key or touch it sees;
+        // put it back to sleep once it has
+        setTimeout(function () { audio(false); }, 0);
+      } else if (!document.hidden) {
+        audio(true);
+      }
+    }, { passive: true });
   });
+  // Touches on the startup screen are its own business: they don't reach the
+  // engine's first-touch audio start, so the game stays silent behind it.
+  (function () {
+    var s = document.getElementById("splash");
+    if (!s) return;
+    ["touchstart", "touchend", "mousedown", "keydown"].forEach(function (type) {
+      s.addEventListener(type, function (e) { e.stopPropagation(); }, { passive: true });
+    });
+  })();
   // No long-press menus or text selection over the game.
   document.addEventListener("contextmenu", function (e) { e.preventDefault(); });
 
