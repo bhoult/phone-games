@@ -111,7 +111,7 @@
       if (held) {
         // the engine starts its audio on the first key or touch it sees;
         // put it back to sleep once it has
-        setTimeout(function () { audio(false); }, 0);
+        setTimeout(function () { if (held) audio(false); }, 0);
       } else if (!document.hidden) {
         audio(true);
       }
