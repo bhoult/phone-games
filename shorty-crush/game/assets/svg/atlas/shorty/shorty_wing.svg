@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="106" height="170" viewBox="52 190 66 106">
+  <!-- her wing. She has the one, and she makes it work. -->
+  <path d="M94 196 C74 202 58 232 60 260 C61 274 68 284 77 287 C78 279 85 279 88 289 C91 280 98 281 101 288 C112 270 115 236 109 212 C106 202 101 196 94 196 Z" fill="#ffffff" stroke="#3b3a52" stroke-width="3.5" stroke-linejoin="round"/>
+  <path d="M72 240 C72 254 74 266 78 276 M88 228 C86 248 87 264 90 278" fill="none" stroke="#cfd5e6" stroke-width="3.2" stroke-linecap="round"/>
+  <path d="M70 232 C74 218 82 208 92 204" fill="none" stroke="#e3e7f3" stroke-width="4" stroke-linecap="round"/>
+</svg>

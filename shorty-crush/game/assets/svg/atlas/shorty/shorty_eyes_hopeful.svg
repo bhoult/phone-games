@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="208" height="120" viewBox="85 58 130 75">
+  <!-- the cricket dance eyes: enormous, shining, entirely sure that this time there is a cricket -->
+  <ellipse cx="123" cy="102" rx="18" ry="19.5" fill="#9a4e10" stroke="#1d1a2a" stroke-width="2.8"/>
+  <ellipse cx="123" cy="107.1" rx="14.0" ry="12.9" fill="#f09a2a"/>
+  <circle cx="124" cy="99" r="12" fill="#1d1a2a"/>
+  <circle cx="118.0" cy="91.6" r="6.6" fill="#fff"/>
+  <circle cx="130.7" cy="105.7" r="3.2" fill="#fff" opacity="0.9"/>
+  <ellipse cx="177" cy="102" rx="18" ry="19.5" fill="#9a4e10" stroke="#1d1a2a" stroke-width="2.8"/>
+  <ellipse cx="177" cy="107.1" rx="14.0" ry="12.9" fill="#f09a2a"/>
+  <circle cx="176" cy="99" r="12" fill="#1d1a2a"/>
+  <circle cx="170.0" cy="91.6" r="6.6" fill="#fff"/>
+  <circle cx="182.7" cy="105.7" r="3.2" fill="#fff" opacity="0.9"/>
+  <circle cx="119" cy="107" r="1.9" fill="#fff" opacity="0.85"/>
+  <circle cx="171" cy="107" r="1.9" fill="#fff" opacity="0.85"/>
+  <path d="M101 91 Q117 78 141 69" fill="none" stroke="#8a90aa" stroke-width="4.5" stroke-linecap="round"/>
+  <path d="M199 91 Q183 78 159 69" fill="none" stroke="#8a90aa" stroke-width="4.5" stroke-linecap="round"/>
+  <path d="M206 70 l2.2 5.6 l5.6 2.2 l-5.6 2.2 l-2.2 5.6 l-2.2 -5.6 l-5.6 -2.2 l5.6 -2.2 Z M93 84 l1.6 4 l4 1.6 l-4 1.6 l-1.6 4 l-1.6 -4 l-4 -1.6 l4 -1.6 Z" fill="#ffd23a" stroke="#c98a00" stroke-width="1.2" stroke-linejoin="round"/>
+</svg>

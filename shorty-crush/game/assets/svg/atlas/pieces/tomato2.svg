@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="192" viewBox="0 0 100 100">
+  <defs>
+    <radialGradient id="g" cx="36%" cy="30%" r="80%">
+      <stop offset="0" stop-color="#ff9a6a"/>
+      <stop offset="0.55" stop-color="#f0432a"/>
+      <stop offset="1" stop-color="#c41a14"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="50" cy="93" rx="34" ry="4.5" fill="#000" opacity="0.2"/>
+  <path d="M50 20 C76 14 92 34 92 55 C92 76 74 91 50 91 C26 91 8 76 8 55 C8 34 24 14 50 20 Z" fill="url(#g)" stroke="#7d0f0a" stroke-width="3.5" stroke-linejoin="round"/>
+  <ellipse cx="27" cy="40" rx="9" ry="5.5" fill="#fff" opacity="0.45" transform="rotate(-34 27 40)"/>
+  <!-- stalk -->
+  <path d="M50 22 C50 14 52 9 57 6" fill="none" stroke="#2a6e1c" stroke-width="5" stroke-linecap="round"/>
+  <path d="M50 24 C44 16 34 15 27 19 C34 22 38 27 44 28 C40 31 38 36 39 40 C45 38 49 33 50 28 C51 33 55 38 61 40 C62 36 60 31 56 28 C62 27 66 22 73 19 C66 15 56 16 50 24 Z" fill="#56c23e" stroke="#2a6e1c" stroke-width="2.8" stroke-linejoin="round"/>
+  <!-- it knows what it is doing -->
+  <path d="M24 46 L44 54 M76 46 L56 54" stroke="#4a0806" stroke-width="4.2" stroke-linecap="round"/>
+  <ellipse cx="35" cy="59" rx="7.5" ry="7" fill="#fff" stroke="#4a0806" stroke-width="2.2"/>
+  <ellipse cx="65" cy="59" rx="7.5" ry="7" fill="#fff" stroke="#4a0806" stroke-width="2.2"/>
+  <circle cx="37" cy="60" r="3.4" fill="#2a0504"/><circle cx="63" cy="60" r="3.4" fill="#2a0504"/>
+  <path d="M33 73 Q50 86 67 73 Q50 78 33 73 Z" fill="#4a0806" stroke="#4a0806" stroke-width="2.4" stroke-linejoin="round"/>
+  <path d="M41 75.5 L44 79 L47 76.8 M53 76.8 L56 79 L59 75.5" fill="none" stroke="#fff" stroke-width="1.6" stroke-linejoin="round"/>
+  <!-- still on the vine: takes two -->
+  <path d="M6 44 C24 30 40 60 58 46 C72 36 84 46 95 40" fill="none" stroke="#2a6e1c" stroke-width="6.5" stroke-linecap="round"/>
+  <path d="M6 44 C24 30 40 60 58 46 C72 36 84 46 95 40" fill="none" stroke="#56c23e" stroke-width="3" stroke-linecap="round"/>
+  <path d="M8 78 C26 90 44 66 62 82 C74 92 86 84 94 78" fill="none" stroke="#2a6e1c" stroke-width="6.5" stroke-linecap="round"/>
+  <path d="M8 78 C26 90 44 66 62 82 C74 92 86 84 94 78" fill="none" stroke="#56c23e" stroke-width="3" stroke-linecap="round"/>
+  <path d="M84 40 C88 30 96 28 98 32 C96 40 90 44 84 40 Z M14 82 C8 90 2 90 1 86 C3 79 9 77 14 82 Z" fill="#56c23e" stroke="#2a6e1c" stroke-width="2.2" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="672" height="462" viewBox="0 -100 320 220">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff6dc"/><stop offset="1" stop-color="#f0d49a"/></linearGradient></defs>
+  <!-- the ropes it hangs from -->
+  <g fill="none" stroke-linecap="round">
+    <path d="M40 -100 V34 M280 -100 V34" stroke="#5a3a14" stroke-width="9"/>
+    <path d="M40 -100 V34 M280 -100 V34" stroke="#d9b06a" stroke-width="5"/>
+    <path d="M38 -96 l4 4 M278 -96 l4 4 M38 -88 l4 4 M278 -88 l4 4 M38 -80 l4 4 M278 -80 l4 4 M38 -72 l4 4 M278 -72 l4 4 M38 -64 l4 4 M278 -64 l4 4 M38 -56 l4 4 M278 -56 l4 4 M38 -48 l4 4 M278 -48 l4 4 M38 -40 l4 4 M278 -40 l4 4 M38 -32 l4 4 M278 -32 l4 4 M38 -24 l4 4 M278 -24 l4 4 M38 -16 l4 4 M278 -16 l4 4 M38 -8 l4 4 M278 -8 l4 4 M38 0 l4 4 M278 0 l4 4 M38 8 l4 4 M278 8 l4 4 M38 16 l4 4 M278 16 l4 4 M38 24 l4 4 M278 24 l4 4" stroke="#8a6020" stroke-width="1.6"/>
+  </g>
+  <rect x="14" y="33" width="292" height="76" rx="14" fill="#3a2208" opacity="0.35" transform="translate(0 5)"/>
+  <rect x="14" y="30" width="292" height="76" rx="14" fill="url(#g)" stroke="#7a4a1e" stroke-width="5"/>
+  <path d="M30 42 H290" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity="0.9"/>
+  <path d="M26 92 C80 96 160 88 294 94 M40 62 C70 60 90 64 110 62 M220 78 C240 76 262 80 286 78" fill="none" stroke="#dcb877" stroke-width="2.4" stroke-linecap="round" opacity="0.8"/>
+  <g fill="#8a5a22"><circle cx="40" cy="44" r="5"/><circle cx="280" cy="44" r="5"/></g>
+  <g fill="#d9b06a"><circle cx="40" cy="44" r="2.2"/><circle cx="280" cy="44" r="2.2"/></g>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="384" height="240" viewBox="0 0 240 150">
+  <!-- spa day -->
+  <ellipse cx="112" cy="100" rx="108" ry="28" fill="#f3e2bd" opacity="0.6"/>
+  <g transform="translate(0 13) rotate(-4 110 80)">
+    <path d="M66 76 C46 78 26 72 10 58 C26 52 52 56 72 66 Z" fill="#e3e7f3" stroke="#3b3a52" stroke-width="3.5" stroke-linejoin="round"/>
+    <path d="M66 64 C48 58 30 44 20 26 C36 26 58 40 76 56 Z" fill="#ffffff" stroke="#3b3a52" stroke-width="3.5" stroke-linejoin="round"/>
+    <path d="M165 27 C163 16 172 12 176 19 C178 9 189 10 189 20 C195 14 201 21 196 30 Z" fill="#ef3340" stroke="#a3121f" stroke-width="2.6" stroke-linejoin="round"/>
+    <path d="M62 62 C76 40 110 36 136 46 C146 38 152 28 166 24 C186 18 204 32 204 50 C204 62 196 72 184 76 C176 84 170 96 164 106 C150 122 116 126 88 118 C66 112 54 92 62 62 Z" fill="#ffffff" stroke="#3b3a52" stroke-width="3.5" stroke-linejoin="round"/>
+    <ellipse cx="178" cy="60" rx="7" ry="4.5" fill="#ffb7c0" opacity="0.75"/>
+    <path d="M200 40 L224 50 L200 58 Z" fill="#ffb020" stroke="#a85a00" stroke-width="2.6" stroke-linejoin="round"/>
+    <path d="M202 50 L216 50" stroke="#a85a00" stroke-width="2" stroke-linecap="round"/>
+    <path d="M197 61 C203 63 205 73 199 77 C193 77 191 67 197 61 Z" fill="#ef3340" stroke="#a3121f" stroke-width="2.4" stroke-linejoin="round"/>
+    <path d="M180 46 Q187 38 194 46" fill="none" stroke="#1d1a2a" stroke-width="3" stroke-linecap="round"/>
+    <path d="M92 74 C84 54 86 34 98 20 C110 30 122 52 124 76 C116 86 100 84 92 74 Z" fill="#ffffff" stroke="#3b3a52" stroke-width="3.2" stroke-linejoin="round"/>
+    <path d="M100 34 C102 46 104 58 104 70 M110 44 C112 54 114 62 114 72" fill="none" stroke="#cfd5e6" stroke-width="2.8" stroke-linecap="round"/>
+  </g>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M120 116 L150 100 M150 100 L162 94 M150 100 L160 104 M150 100 L152 110 M120 116 L120 116" stroke="#a85a00" stroke-width="9"/>
+    <path d="M120 116 L150 100 M150 100 L162 94 M150 100 L160 104 M150 100 L152 110 M120 116 L120 116" stroke="#ffb020" stroke-width="4.6"/>
+  </g>
+
+  <!-- the dust, up to her chest -->
+  <path d="M4 112 Q16 100 28 108 T52 108 T76 108 T100 108 T124 108 T148 108 T172 108 T196 108 T220 108 Q234 110 234 122 Q232 147 119 148 Q6 147 4 122 Z" fill="#e2c188"/>
+  <path d="M20 120 q10 -6 20 0 M66 126 q10 -6 20 0 M118 120 q10 -6 20 0 M166 126 q10 -6 20 0" fill="none" stroke="#f6e6c2" stroke-width="3" stroke-linecap="round"/>
+  <g fill="#c9a468"><circle cx="50" cy="128" r="2"/><circle cx="104" cy="130" r="2.2"/><circle cx="152" cy="124" r="1.8"/><circle cx="200" cy="128" r="2"/></g>
+  <g fill="#f3e2bd" opacity="0.92"><circle cx="60" cy="52" r="10"/><circle cx="76" cy="38" r="7"/><circle cx="44" cy="70" r="6"/><circle cx="212" cy="96" r="7"/><circle cx="26" cy="96" r="5"/></g>
+</svg>

@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7ccbf8"/><stop offset="1" stop-color="#3b93e0"/></linearGradient>
+    <radialGradient id="glow" cx="50%" cy="46%" r="50%"><stop offset="0" stop-color="#fff6b8" stop-opacity="0.95"/><stop offset="1" stop-color="#fff6b8" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="512" height="512" fill="url(#bg)"/>
+  <circle cx="256" cy="236" r="250" fill="url(#glow)"/>
+  <!-- grass -->
+  <path d="M0 404 Q130 376 256 400 T512 392 V512 H0 Z" fill="#62c545"/>
+  <path d="M0 404 Q130 376 256 400 T512 392 V414 Q380 396 256 418 T0 424 Z" fill="#8ee05a"/>
+  <!-- Shorty, from the chest up -->
+  <g transform="translate(236 250) scale(2.2) translate(-150 -118)">
+  <!-- legs and feet: three toes each, pointing at you -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M127 294 V311 M127 311 L111 320 M127 311 V322 M127 311 L143 320 M173 294 V311 M173 311 L157 320 M173 311 V322 M173 311 L189 320" stroke="#a85a00" stroke-width="10.5"/>
+    <path d="M127 294 V311 M127 311 L111 320 M127 311 V322 M127 311 L143 320 M173 294 V311 M173 311 L157 320 M173 311 V322 M173 311 L189 320" stroke="#ffb020" stroke-width="5.5"/>
+  </g>
+  <!-- one round hen -->
+  <path d="M150 150 C204 150 240 198 240 248 C240 292 198 308 150 308 C102 308 60 292 60 248 C60 198 96 150 150 150 Z" fill="#ffffff" stroke="#3b3a52" stroke-width="3.5"/>
+  <path d="M66 258 C84 296 216 296 234 258 C230 292 192 304 150 304 C108 304 70 292 66 258 Z" fill="#e3e7f3"/>
+  <!-- chest feathers -->
+  <path d="M126 212 q8 10 16 0 M158 212 q8 10 16 0 M110 232 q8 10 16 0 M142 232 q8 10 16 0 M174 232 q8 10 16 0 M126 252 q8 10 16 0 M158 252 q8 10 16 0 M142 272 q8 10 16 0" fill="none" stroke="#cfd5e6" stroke-width="3.2" stroke-linecap="round"/>
+
+  <!-- her wing. She has the one, and she makes it work. -->
+  <path d="M94 196 C74 202 58 232 60 260 C61 274 68 284 77 287 C78 279 85 279 88 289 C91 280 98 281 101 288 C112 270 115 236 109 212 C106 202 101 196 94 196 Z" fill="#ffffff" stroke="#3b3a52" stroke-width="3.5" stroke-linejoin="round"/>
+  <path d="M72 240 C72 254 74 266 78 276 M88 228 C86 248 87 264 90 278" fill="none" stroke="#cfd5e6" stroke-width="3.2" stroke-linecap="round"/>
+  <path d="M70 232 C74 218 82 208 92 204" fill="none" stroke="#e3e7f3" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- the short comb she is named for -->
+  <path d="M128 54 C122 44 131 33 140 40 C141 27 159 27 160 40 C169 33 178 44 172 54 C160 58 140 58 128 54 Z" fill="#ef3340" stroke="#a3121f" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M133 44 q3 -4 7 -2 M146 35 q4 -3 8 0" fill="none" stroke="#ff8a8f" stroke-width="2.6" stroke-linecap="round"/>
+
+  <path d="M150 46 C190 46 214 72 214 104 C214 126 205 142 192 152 C181 160 167 164 150 164 C133 164 119 160 108 152 C95 142 86 126 86 104 C86 72 110 46 150 46 Z" fill="#ffffff" stroke="#3b3a52" stroke-width="3.5"/>
+  <path d="M92 124 C100 148 122 160 150 160 C178 160 200 148 208 124 C204 150 180 161 150 161 C120 161 96 150 92 124 Z" fill="#e3e7f3"/>
+  <ellipse cx="106" cy="128" rx="10" ry="6.5" fill="#ffb7c0" opacity="0.75"/>
+  <ellipse cx="194" cy="128" rx="10" ry="6.5" fill="#ffb7c0" opacity="0.75"/>
+  <!-- wattles -->
+  <path d="M141 136 C133 143 131 158 137 167 C143 174 149 166 149 153 C149 146 146 139 141 136 Z" fill="#ef3340" stroke="#a3121f" stroke-width="2.6" stroke-linejoin="round"/>
+  <path d="M159 136 C167 143 169 158 163 167 C157 174 151 166 151 153 C151 146 154 139 159 136 Z" fill="#ef3340" stroke="#a3121f" stroke-width="2.6" stroke-linejoin="round"/>
+  <path d="M138 148 q-2 6 1 12" fill="none" stroke="#ff8a8f" stroke-width="2.2" stroke-linecap="round"/>
+
+  <ellipse cx="124" cy="100" rx="14" ry="15" fill="#9a4e10" stroke="#1d1a2a" stroke-width="2.8"/>
+  <ellipse cx="124" cy="103.9" rx="10.9" ry="9.9" fill="#f09a2a"/>
+  <circle cx="124" cy="100" r="8" fill="#1d1a2a"/>
+  <circle cx="120.0" cy="95.0" r="4.0" fill="#fff"/>
+  <circle cx="128.5" cy="104.5" r="1.9" fill="#fff" opacity="0.9"/>
+  <ellipse cx="176" cy="100" rx="14" ry="15" fill="#9a4e10" stroke="#1d1a2a" stroke-width="2.8"/>
+  <ellipse cx="176" cy="103.9" rx="10.9" ry="9.9" fill="#f09a2a"/>
+  <circle cx="176" cy="100" r="8" fill="#1d1a2a"/>
+  <circle cx="172.0" cy="95.0" r="4.0" fill="#fff"/>
+  <circle cx="180.5" cy="104.5" r="1.9" fill="#fff" opacity="0.9"/>
+  <path d="M110 92 l-7 -4 M113 87 l-5 -7 M190 92 l7 -4 M187 87 l5 -7" fill="none" stroke="#1d1a2a" stroke-width="2.6" stroke-linecap="round"/>
+
+  <path d="M137 124 Q150 130 163 124 Q161 142 150 149 Q139 142 137 124 Z" fill="#f08a00" stroke="#a85a00" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M140 126 Q150 131 160 126 Q158 138 150 142 Q142 138 140 126 Z" fill="#c2334d"/>
+  <path d="M133 113 Q150 106 167 113 Q164 124 150 131 Q136 124 133 113 Z" fill="#ffb020" stroke="#a85a00" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M140 113 q10 -3 18 0" fill="none" stroke="#ffe08a" stroke-width="2.4" stroke-linecap="round"/>
+</g>
+  <!-- the cricket she has her hopes up about -->
+  <g transform="translate(330 322) scale(1.62)">
+  <defs>
+    <linearGradient id="ck" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#c9f25a"/>
+      <stop offset="1" stop-color="#63b81c"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="50" cy="92" rx="34" ry="4.5" fill="#000" opacity="0.18"/>
+  <!-- feelers -->
+  <path d="M74 33 Q76 16 91 11 M68 33 Q64 14 48 10" fill="none" stroke="#2f6b0a" stroke-width="3" stroke-linecap="round"/>
+  <!-- far legs -->
+  <path d="M56 68 L52 84 L44 86 M70 66 L76 82 L84 82" fill="none" stroke="#2f6b0a" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- the jumping leg: shin first, thigh on top -->
+  <path d="M27 24 L13 80 L5 82" fill="none" stroke="#2f6b0a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M27 24 L13 80" fill="none" stroke="#8ed62e" stroke-width="2" stroke-linecap="round"/>
+  <!-- body -->
+  <path d="M18 60 C16 44 38 34 60 36 C74 37 84 44 86 54 C88 66 70 74 46 74 C30 74 20 70 18 60 Z" fill="url(#ck)" stroke="#2f6b0a" stroke-width="3.5" stroke-linejoin="round"/>
+  <path d="M26 54 C38 44 54 42 66 46" fill="none" stroke="#3f8f10" stroke-width="3" stroke-linecap="round"/>
+  <path d="M34 64 C44 60 54 60 62 62" fill="none" stroke="#3f8f10" stroke-width="2.4" stroke-linecap="round" opacity="0.7"/>
+  <path d="M40 68 C32 54 24 38 26 22 C38 26 50 44 56 64 C52 70 44 72 40 68 Z" fill="#a6e63c" stroke="#2f6b0a" stroke-width="3.5" stroke-linejoin="round"/>
+  <path d="M31 30 C36 38 42 48 46 58" fill="none" stroke="#e6ffa0" stroke-width="2.6" stroke-linecap="round" opacity="0.8"/>
+  <!-- head -->
+  <circle cx="75" cy="48" r="16" fill="url(#ck)" stroke="#2f6b0a" stroke-width="3.5"/>
+  <ellipse cx="69" cy="39" rx="6" ry="3.4" fill="#fff" opacity="0.5" transform="rotate(-28 69 39)"/>
+  <circle cx="79" cy="45" r="6.2" fill="#fff" stroke="#1d2a0a" stroke-width="2"/>
+  <circle cx="80.6" cy="45.6" r="3.2" fill="#1d2a0a"/>
+  <circle cx="79.4" cy="44.2" r="1.2" fill="#fff"/>
+  <path d="M78 56 Q83 59 87 54" fill="none" stroke="#1d2a0a" stroke-width="2.2" stroke-linecap="round"/>
+</g>
+</svg>

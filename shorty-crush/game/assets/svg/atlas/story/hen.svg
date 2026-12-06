@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="302" height="386" viewBox="52 6 240 322">
+  <!-- a sister: Mabel, or one of the other four -->
+
+  <path d="M222 248 C238 228 258 212 282 208 C284 228 262 248 238 258 Z" fill="#e3e7f3" stroke="#3b3a52" stroke-width="3.5" stroke-linejoin="round"/>
+  <path d="M212 244 C220 210 242 184 266 174 C272 194 254 226 232 250 Z" fill="#ffffff" stroke="#3b3a52" stroke-width="3.5" stroke-linejoin="round"/>
+  <path d="M204 240 C202 206 214 172 232 156 C244 172 240 212 226 244 Z" fill="#ffffff" stroke="#3b3a52" stroke-width="3.5" stroke-linejoin="round"/>
+  <path d="M222 176 C218 194 216 212 216 230 M254 190 C244 204 236 220 230 236" fill="none" stroke="#cfd5e6" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- legs and feet: three toes each, pointing at you -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M127 294 V311 M127 311 L111 320 M127 311 V322 M127 311 L143 320 M173 294 V311 M173 311 L157 320 M173 311 V322 M173 311 L189 320" stroke="#a85a00" stroke-width="10.5"/>
+    <path d="M127 294 V311 M127 311 L111 320 M127 311 V322 M127 311 L143 320 M173 294 V311 M173 311 L157 320 M173 311 V322 M173 311 L189 320" stroke="#ffb020" stroke-width="5.5"/>
+  </g>
+  <!-- one round hen -->
+  <path d="M150 150 C204 150 240 198 240 248 C240 292 198 308 150 308 C102 308 60 292 60 248 C60 198 96 150 150 150 Z" fill="#ffffff" stroke="#3b3a52" stroke-width="3.5"/>
+  <path d="M66 258 C84 296 216 296 234 258 C230 292 192 304 150 304 C108 304 70 292 66 258 Z" fill="#e3e7f3"/>
+  <!-- chest feathers -->
+  <path d="M126 212 q8 10 16 0 M158 212 q8 10 16 0 M110 232 q8 10 16 0 M142 232 q8 10 16 0 M174 232 q8 10 16 0 M126 252 q8 10 16 0 M158 252 q8 10 16 0 M142 272 q8 10 16 0" fill="none" stroke="#cfd5e6" stroke-width="3.2" stroke-linecap="round"/>
+
+  <!-- her wing. She has the one, and she makes it work. -->
+  <path d="M94 196 C74 202 58 232 60 260 C61 274 68 284 77 287 C78 279 85 279 88 289 C91 280 98 281 101 288 C112 270 115 236 109 212 C106 202 101 196 94 196 Z" fill="#ffffff" stroke="#3b3a52" stroke-width="3.5" stroke-linejoin="round"/>
+  <path d="M72 240 C72 254 74 266 78 276 M88 228 C86 248 87 264 90 278" fill="none" stroke="#cfd5e6" stroke-width="3.2" stroke-linecap="round"/>
+  <path d="M70 232 C74 218 82 208 92 204" fill="none" stroke="#e3e7f3" stroke-width="4" stroke-linecap="round"/>
+<g transform="translate(300 0) scale(-1 1)">
+  <!-- her wing. She has the one, and she makes it work. -->
+  <path d="M94 196 C74 202 58 232 60 260 C61 274 68 284 77 287 C78 279 85 279 88 289 C91 280 98 281 101 288 C112 270 115 236 109 212 C106 202 101 196 94 196 Z" fill="#ffffff" stroke="#3b3a52" stroke-width="3.5" stroke-linejoin="round"/>
+  <path d="M72 240 C72 254 74 266 78 276 M88 228 C86 248 87 264 90 278" fill="none" stroke="#cfd5e6" stroke-width="3.2" stroke-linecap="round"/>
+  <path d="M70 232 C74 218 82 208 92 204" fill="none" stroke="#e3e7f3" stroke-width="4" stroke-linecap="round"/>
+</g><path d="M124 56 C116 44 124 26 136 34 C134 16 152 8 156 26 C164 12 180 22 172 38 C184 34 188 50 176 56 C160 60 140 60 124 56 Z" fill="#ef3340" stroke="#a3121f" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M132 42 q3 -5 7 -3 M150 24 q4 -4 7 1" fill="none" stroke="#ff8a8f" stroke-width="2.6" stroke-linecap="round"/>
+  <path d="M150 46 C190 46 214 72 214 104 C214 126 205 142 192 152 C181 160 167 164 150 164 C133 164 119 160 108 152 C95 142 86 126 86 104 C86 72 110 46 150 46 Z" fill="#ffffff" stroke="#3b3a52" stroke-width="3.5"/>
+  <path d="M92 124 C100 148 122 160 150 160 C178 160 200 148 208 124 C204 150 180 161 150 161 C120 161 96 150 92 124 Z" fill="#e3e7f3"/>
+  <ellipse cx="106" cy="128" rx="10" ry="6.5" fill="#ffb7c0" opacity="0.75"/>
+  <ellipse cx="194" cy="128" rx="10" ry="6.5" fill="#ffb7c0" opacity="0.75"/>
+  <!-- wattles -->
+  <path d="M141 136 C133 143 131 158 137 167 C143 174 149 166 149 153 C149 146 146 139 141 136 Z" fill="#ef3340" stroke="#a3121f" stroke-width="2.6" stroke-linejoin="round"/>
+  <path d="M159 136 C167 143 169 158 163 167 C157 174 151 166 151 153 C151 146 154 139 159 136 Z" fill="#ef3340" stroke="#a3121f" stroke-width="2.6" stroke-linejoin="round"/>
+  <path d="M138 148 q-2 6 1 12" fill="none" stroke="#ff8a8f" stroke-width="2.2" stroke-linecap="round"/>
+
+  <path d="M109 105 Q124 86 139 105" fill="none" stroke="#1d1a2a" stroke-width="4" stroke-linecap="round"/>
+  <path d="M161 105 Q176 86 191 105" fill="none" stroke="#1d1a2a" stroke-width="4" stroke-linecap="round"/>
+  <path d="M111 99 l-7 -3 M189 99 l7 -3" fill="none" stroke="#1d1a2a" stroke-width="2.6" stroke-linecap="round"/>
+
+  <path d="M133 113 Q150 106 167 113 Q164 130 150 141 Q136 130 133 113 Z" fill="#ffb020" stroke="#a85a00" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M136 122 Q150 129 164 122" fill="none" stroke="#a85a00" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M140 113 q10 -3 18 0" fill="none" stroke="#ffe08a" stroke-width="2.4" stroke-linecap="round"/>
+</svg>

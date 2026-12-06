@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="90" viewBox="0 0 200 60">
+  <!-- the lap quilt -->
+  <ellipse cx="100" cy="52" rx="92" ry="7" fill="#000" opacity="0.16"/>
+  <g><rect x="12" y="14" width="22" height="16" fill="#ff8fa8"/><rect x="12" y="30" width="22" height="16" fill="#8fd4ff"/><rect x="34" y="14" width="22" height="16" fill="#ffd76a"/><rect x="34" y="30" width="22" height="16" fill="#b6e88a"/><rect x="56" y="14" width="22" height="16" fill="#8fd4ff"/><rect x="56" y="30" width="22" height="16" fill="#d0a8ff"/><rect x="78" y="14" width="22" height="16" fill="#b6e88a"/><rect x="78" y="30" width="22" height="16" fill="#ff8fa8"/><rect x="100" y="14" width="22" height="16" fill="#d0a8ff"/><rect x="100" y="30" width="22" height="16" fill="#ffd76a"/><rect x="122" y="14" width="22" height="16" fill="#ff8fa8"/><rect x="122" y="30" width="22" height="16" fill="#8fd4ff"/><rect x="144" y="14" width="22" height="16" fill="#ffd76a"/><rect x="144" y="30" width="22" height="16" fill="#b6e88a"/><rect x="166" y="14" width="22" height="16" fill="#8fd4ff"/><rect x="166" y="30" width="22" height="16" fill="#d0a8ff"/></g>
+  <path d="M12 14 H188 V46 H12 Z" fill="none" stroke="#7a4a6a" stroke-width="2.8" stroke-linejoin="round"/>
+  <path d="M34 14 V46 M56 14 V46 M78 14 V46 M100 14 V46 M122 14 V46 M144 14 V46 M166 14 V46 M12 30 H188" stroke="#fff" stroke-width="1.6" stroke-dasharray="3 3" opacity="0.8"/>
+  <path d="M12 46 q6 6 11 0 q6 6 11 0 q6 6 11 0 q6 6 11 0 q6 6 11 0 q6 6 11 0 q6 6 11 0 q6 6 11 0 q6 6 11 0 q6 6 11 0 q6 6 11 0 q6 6 11 0 q6 6 11 0 q6 6 11 0 q6 6 11 0 q6 6 11 0" fill="none" stroke="#7a4a6a" stroke-width="2.2"/>
+</svg>

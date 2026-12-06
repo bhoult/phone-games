@@ -1,0 +1,7 @@
+[package]
+name = "shorty-core"
+version = "0.1.0"
+edition = "2021"
+description = "Shorty Crush board rules: pure logic, no rendering, no dependencies."
+
+[dependencies]

@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 100 100">
+  <!-- a hen's footprint: three toes forward, one back -->
+  <path d="M50 58 V14 M50 56 L22 26 M50 56 L78 26 M50 58 V88" fill="none" stroke="#fff" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

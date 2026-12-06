@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="294" viewBox="50 144 200 184">
+  <!-- legs and feet: three toes each, pointing at you -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M127 294 V311 M127 311 L111 320 M127 311 V322 M127 311 L143 320 M173 294 V311 M173 311 L157 320 M173 311 V322 M173 311 L189 320" stroke="#a85a00" stroke-width="10.5"/>
+    <path d="M127 294 V311 M127 311 L111 320 M127 311 V322 M127 311 L143 320 M173 294 V311 M173 311 L157 320 M173 311 V322 M173 311 L189 320" stroke="#ffb020" stroke-width="5.5"/>
+  </g>
+  <!-- one round hen -->
+  <path d="M150 150 C204 150 240 198 240 248 C240 292 198 308 150 308 C102 308 60 292 60 248 C60 198 96 150 150 150 Z" fill="#ffffff" stroke="#3b3a52" stroke-width="3.5"/>
+  <path d="M66 258 C84 296 216 296 234 258 C230 292 192 304 150 304 C108 304 70 292 66 258 Z" fill="#e3e7f3"/>
+  <!-- chest feathers -->
+  <path d="M126 212 q8 10 16 0 M158 212 q8 10 16 0 M110 232 q8 10 16 0 M142 232 q8 10 16 0 M174 232 q8 10 16 0 M126 252 q8 10 16 0 M158 252 q8 10 16 0 M142 272 q8 10 16 0" fill="none" stroke="#cfd5e6" stroke-width="3.2" stroke-linecap="round"/>
+</svg>
