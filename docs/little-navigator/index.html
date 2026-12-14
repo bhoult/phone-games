@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Little Navigator</title>
+<meta name="description" content="A pretend navigation screen for small children: pick a place, watch the map drive there, or drive it yourself.">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#27336b">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Little Navigator">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="map" aria-hidden="true"></canvas>
+
+<!-- Where to? The pictures to pick a place from. -->
+<main id="home" class="screen">
+  <header class="h-top">
+    <div class="h-brand">
+      <span class="h-puck" id="h-puck"></span>
+      <div><small>Little Navigator</small><h1>Where to?</h1></div>
+    </div>
+    <div class="h-tools">
+      <span class="h-stars" id="h-stars" aria-label="Stars"></span>
+      <button id="set-math" class="chip" type="button" aria-label="Sums: easy, harder or off"></button>
+      <button id="set-look" class="rbtn" type="button" aria-label="Day or night map"></button>
+      <button id="set-sound" class="rbtn" type="button" aria-label="Sound on or off"></button>
+    </div>
+  </header>
+  <div id="places" class="h-grid"></div>
+</main>
+
+<!-- The whole route, before setting off. -->
+<section id="preview" class="screen" hidden>
+  <button id="pv-back" class="rbtn" type="button" aria-label="Back"></button>
+  <div class="pv-sheet" id="pv-sheet">
+    <div class="pv-head">
+      <span id="pv-icon" class="pv-icon"></span>
+      <div class="pv-text"><b id="pv-name"></b><span id="pv-stats"></span></div>
+    </div>
+    <div class="pv-go">
+      <button id="pv-ride" class="start ride" type="button"><span class="s-ico" id="pv-ride-ico"></span><span>Ride along</span></button>
+      <button id="pv-drive" class="start drive" type="button"><span class="s-ico" id="pv-drive-ico"></span><span>I'm driving</span></button>
+    </div>
+  </div>
+</section>
+
+<!-- On the road. -->
+<section id="nav" class="screen" hidden>
+  <div class="n-top">
+    <div id="banner" class="banner">
+      <span id="b-arrow" class="b-arrow"></span>
+      <div class="b-text"><b id="b-dist"></b><span id="b-street"></span></div>
+    </div>
+    <div class="n-under">
+      <div id="b-then" class="then" hidden><span>Then</span><span id="b-then-arrow" class="then-arrow"></span></div>
+      <div id="b-lanes" class="lanes" hidden><i></i><i></i><i></i></div>
+    </div>
+  </div>
+  <div class="n-tools">
+    <button id="n-sound" class="rbtn" type="button" aria-label="Sound on or off"></button>
+    <button id="n-over" class="rbtn" type="button" aria-label="Show the whole route"></button>
+    <div id="n-compass" class="compass" aria-hidden="true"><i id="n-needle"></i></div>
+  </div>
+  <div class="n-speed" aria-hidden="true">
+    <div class="limit"><small>SPEED<br>LIMIT</small><b id="n-limit">25</b></div>
+    <div class="speedo"><b id="n-mph">0</b><small>mph</small></div>
+  </div>
+  <div id="n-ctl" class="n-ctl" hidden>
+    <button id="c-left" class="pad turn" type="button" aria-label="Turn left"></button>
+    <button id="c-go" class="pad go" type="button" aria-label="Go or stop"><span id="c-go-ico"></span><b id="c-go-text">GO</b></button>
+    <button id="c-right" class="pad turn" type="button" aria-label="Turn right"></button>
+  </div>
+  <div class="n-bar" id="n-bar">
+    <button id="n-home" class="rbtn quiet" type="button" aria-label="Home"></button>
+    <div class="trip">
+      <div class="t-cell"><b id="t-arrive"></b><small>arrival</small></div>
+      <div class="t-cell big"><b id="t-min"></b><small>min</small></div>
+      <div class="t-cell"><b id="t-mi"></b><small id="t-unit">mi</small></div>
+    </div>
+    <div class="t-stars"><span id="t-star-ico"></span><b id="t-stars">0</b></div>
+  </div>
+</section>
+
+<!-- A sum, at a stop. -->
+<div id="math" class="overlay low" hidden>
+  <div class="card m-card">
+    <div class="m-head">
+      <div id="m-q" class="m-q"></div>
+      <button id="m-again" class="rbtn" type="button" aria-label="Say it again"></button>
+    </div>
+    <div id="m-pic" class="m-pic"></div>
+    <div id="m-ans" class="m-ans"></div>
+  </div>
+</div>
+
+<!-- Stop for a moment: go home, or keep going. -->
+<div id="pause" class="overlay" hidden>
+  <div class="card p-card">
+    <button id="p-home" class="start home" type="button"><span class="s-ico" id="p-home-ico"></span><span>Home</span></button>
+    <button id="p-go" class="start ride" type="button"><span class="s-ico" id="p-go-ico"></span><span>Keep going</span></button>
+  </div>
+</div>
+
+<!-- You have arrived. -->
+<div id="arrived" class="overlay" hidden>
+  <div class="card a-card">
+    <div class="a-burst"><span id="a-icon" class="a-icon"></span><span id="a-sticker" class="a-sticker"></span></div>
+    <h2>You have arrived!</h2>
+    <p id="a-name"></p>
+    <p id="a-stars" class="a-stars"></p>
+    <button id="a-next" class="start ride" type="button"><span class="s-ico" id="a-next-ico"></span><span>Where next?</span></button>
+  </div>
+</div>
+
+<script src="game.js"></script>
+</body>
+</html>
