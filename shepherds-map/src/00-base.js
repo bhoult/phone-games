@@ -1,4 +1,4 @@
-// Little Navigator: a pretend turn-by-turn navigation screen for a small
+// Shepherd's Map: a pretend turn-by-turn navigation screen for a small
 // child. Everything hangs off one global, LN. The files in src/ are joined
 // in name order by build.sh into dist/game.js.
 "use strict";

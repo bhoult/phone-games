@@ -8,7 +8,7 @@
   var CAM_DIST = 135;
 
   // ---- what is kept between visits --------------------------------------------
-  var SAVE_KEY = "little-navigator-save-v1";
+  var SAVE_KEY = "shepherds-map-save-v1";
   // An address with test switches in it never writes to the saved game.
   var testing = ["to", "mode", "speed", "math", "look", "mute", "at", "hq"].some(function (k) { return LN.q.has(k); });
   var save = { at: "home", been: {}, stars: 0, mute: false, math: "easy", look: "auto" };

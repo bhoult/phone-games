@@ -5,7 +5,7 @@
 #   ./build.sh          build
 #   ./build.sh serve    build, then serve on http://localhost:8080 (or the
 #                       next free port; PORT=9000 ./build.sh serve to choose)
-#   ./build.sh pages    build, then copy into ../docs/little-navigator, which
+#   ./build.sh pages    build, then copy into ../docs/shepherds-map, which
 #                       is what GitHub Pages serves: commit and push to publish
 #
 # There is nothing to compile: the game is plain JavaScript drawing on a
@@ -33,11 +33,11 @@ sed "s/__BUILD_ID__/$BUILD_ID/" web/sw.js > dist/sw.js
 echo "built dist/ ($(du -sh dist | cut -f1), build $BUILD_ID)"
 
 if [[ "${1:-}" == "pages" ]]; then
-  rm -rf ../docs/little-navigator
+  rm -rf ../docs/shepherds-map
   mkdir -p ../docs
-  cp -r dist ../docs/little-navigator
+  cp -r dist ../docs/shepherds-map
   touch ../docs/.nojekyll
-  echo "copied to ../docs/little-navigator: commit and push to publish it"
+  echo "copied to ../docs/shepherds-map: commit and push to publish it"
 fi
 
 if [[ "${1:-}" == "serve" ]]; then

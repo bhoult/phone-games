@@ -1,6 +1,6 @@
 {
-  "name": "Little Navigator",
-  "short_name": "Navigator",
+  "name": "Shepherd's Map",
+  "short_name": "Shepherd's Map",
   "description": "A pretend car navigation screen for small children: pick a place, follow the blue line, do a sum at the red light.",
   "start_url": "./",
   "scope": "./",

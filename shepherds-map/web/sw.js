@@ -1,8 +1,8 @@
-// Offline cache for Little Navigator. The whole game is a handful of static
+// Offline cache for Shepherd's Map. The whole game is a handful of static
 // files, so they are all fetched at install time; after that no network is
 // needed. __BUILD_ID__ is replaced by build.sh so each build gets a fresh
 // cache.
-const PREFIX = "little-navigator-";
+const PREFIX = "shepherds-map-";
 const CACHE = PREFIX + "__BUILD_ID__";
 const FILES = [
   "./",

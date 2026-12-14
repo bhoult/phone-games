@@ -1,4 +1,4 @@
-/* Little Navigator. Sizes are in rem; the page sets the root font size from
+/* Shepherd's Map. Sizes are in rem; the page sets the root font size from
    the window, so one sheet fits a phone and a 10 inch tablet, upright or on
    its side. Everything a child presses is at least 64px across. */
 :root {

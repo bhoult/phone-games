@@ -1,11 +1,11 @@
-# Little Navigator
+# Shepherd's Map
 
 Made by Claude Fable 5.2, instigated by [Brandon Hoult](https://hoult.co).
 
-**[Play it in your browser](https://bhoult.github.io/phone-games/little-navigator/)**, or on a tablet or phone: open
+**[Play it in your browser](https://bhoult.github.io/phone-games/shepherds-map/)**, or on a tablet or phone: open
 that link and add it to the home screen. After the first visit it plays with no connection.
 
-[![The pictures to pick a place from, the route to the beach, a ride down Main Street, a sum with its counting hint, Recalculating after a wrong turn, and arriving at the library](docs/screens.jpg)](https://bhoult.github.io/phone-games/little-navigator/)
+[![The pictures to pick a place from, the route to the beach, a ride down Main Street, a sum with its counting hint, Recalculating after a wrong turn, and arriving at the library](docs/screens.jpg)](https://bhoult.github.io/phone-games/shepherds-map/)
 
 A pretend car navigation screen, for a small child who would rather watch the
 map than look out of the window. Pick a place from the pictures: the ice cream
@@ -86,7 +86,7 @@ three commands.
 
 ## Play it
 
-Online: <https://bhoult.github.io/phone-games/little-navigator/>
+Online: <https://bhoult.github.io/phone-games/shepherds-map/>
 
 From a copy of this repository:
 
@@ -103,7 +103,7 @@ STOP.
 
 ## Putting it on a tablet
 
-Open <https://bhoult.github.io/phone-games/little-navigator/> and choose "Add to Home screen". A service worker
+Open <https://bhoult.github.io/phone-games/shepherds-map/> and choose "Add to Home screen". A service worker
 keeps the whole game on the device after the first visit, so from then on it
 starts from the home screen and plays with no connection. It turns with the tablet.
 
@@ -117,7 +117,7 @@ any web host. One catch: browsers only allow the offline caching on **https**
 or **localhost**. Opening `http://192.168.x.x:8080` over wifi plays fine but
 will not install for offline use.
 
-The copy at the link above is `docs/little-navigator` at the top of this
+The copy at the link above is `docs/shepherds-map` at the top of this
 repository, served by GitHub Pages. `./build.sh pages` rebuilds it; commit and
 push to publish. The games on that site each keep their saved progress under
 their own name, and each service worker only ever clears its own caches.
